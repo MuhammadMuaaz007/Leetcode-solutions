@@ -78,3 +78,15 @@ Use it for revision, practice, or interview prep
 
 You can check my live LeetCode progress and statistics here:
 👉 https://leetcode.com/u/Muaaz_/
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/MuhammadMuaaz007/Leetcode-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/MuhammadMuaaz007/Leetcode-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
